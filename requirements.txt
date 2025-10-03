@@ -1,0 +1,17 @@
+# Core packages
+pandas
+numpy
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Time Series Forecasting
+prophet
+# Streamlit App
+streamlit
+
+# Optional: for compatibility with older environments
+cmdstanpy
